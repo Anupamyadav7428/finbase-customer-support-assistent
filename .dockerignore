@@ -1,3 +1,4 @@
+```text
 .git
 .env
 .env.*
@@ -10,7 +11,6 @@
 **/.pytest_cache
 backend/app/evaluation
 backend/tests
-backend/data
 backend/vector_store
 chroma_db
 frontend/node_modules
@@ -19,3 +19,4 @@ frontend/dist
 *.doc
 *.docx
 cleaned_docs.json
+```
