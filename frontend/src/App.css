@@ -855,3 +855,126 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ChatGPT-style assistant responses: natural paragraphs with Markdown spacing. */
+.message-list {
+  width: min(820px, 100%);
+  gap: 28px;
+  padding-top: 30px;
+}
+
+.message-content {
+  max-width: min(82%, 640px);
+}
+
+.message--assistant .message-content {
+  flex: 1;
+  max-width: 100%;
+}
+
+.message--assistant .message-bubble {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #26392e;
+  font-size: 14px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.message--assistant .message-bubble p {
+  margin: 0 0 14px;
+}
+
+.message--assistant .message-bubble ul,
+.message--assistant .message-bubble ol {
+  margin: 8px 0 16px;
+  padding-left: 26px;
+}
+
+.message--assistant .message-bubble li {
+  padding-left: 4px;
+  margin: 5px 0;
+}
+
+.message--assistant .message-bubble h1,
+.message--assistant .message-bubble h2,
+.message--assistant .message-bubble h3 {
+  margin: 20px 0 10px;
+  color: #26392e;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.message--assistant .message-bubble strong {
+  color: #26392e;
+  font-weight: 700;
+}
+
+.message--assistant .message-bubble blockquote {
+  margin: 12px 0;
+  padding: 2px 0 2px 14px;
+  border-left: 3px solid #a8c8b0;
+  color: #607268;
+}
+
+.message--assistant .message-bubble pre {
+  overflow-x: auto;
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px solid rgba(63, 109, 73, 0.12);
+  border-radius: 12px;
+  background: rgba(240, 245, 240, 0.9);
+  font-size: 12px;
+}
+
+.message--assistant .message-bubble code {
+  border-radius: 5px;
+  background: rgba(63, 109, 73, 0.08);
+  padding: 2px 5px;
+  font-size: 0.9em;
+}
+
+.message--assistant .message-bubble pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.message--assistant .message-bubble table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 12px 0 16px;
+  font-size: 13px;
+}
+
+.message--assistant .message-bubble th,
+.message--assistant .message-bubble td {
+  padding: 8px 12px;
+  border: 1px solid rgba(63, 109, 73, 0.16);
+  text-align: left;
+}
+
+.message--assistant .message-bubble th {
+  background: rgba(63, 109, 73, 0.07);
+  font-weight: 700;
+}
+
+@media (max-width: 620px) {
+  .message-content {
+    max-width: 88%;
+  }
+
+  .message--assistant .message-content {
+    max-width: 100%;
+  }
+
+  .message--assistant .message-bubble {
+    font-size: 14px;
+  }
+}
