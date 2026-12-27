@@ -1,4 +1,5 @@
 from langchain_core.output_parsers import StrOutputParser
+import re
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import (
     RunnableLambda,
@@ -15,6 +16,16 @@ from ..config import (
 
 def format_docs(docs):
     return "\n\n".join(doc.page_content for doc in docs)
+
+
+def format_answer(answer: str) -> str:
+    """Place each bullet point in its own paragraph."""
+    answer = answer.strip()
+    return re.sub(
+        r"\s*•\s*",
+        lambda match: ("\n\n" if match.start() else "") + "• ",
+        answer,
+    )
 
 
 def invoke_chain(retriever):
@@ -71,19 +82,33 @@ def invoke_chain(retriever):
     and terms exactly as provided in the context.
     6. Never confuse policies or information belonging
     to different financial products.
-    7. For calculations, show the formula, steps, and
-    final result using only available information.
-    8. If required calculation inputs are missing,
-    clearly explain what is needed.
-    9. For comparisons, use separate bold product headings
-    and concise bullets with bold labels.
-    10. For simple questions, prefer short answers.
-        For complex questions, use clear headings and bullets.
-    11. Use simple, professional English that customers
+    7. For every calculation, explain the solution step by step:
+       a. List the values given in the context and what needs to be calculated.
+       b. State the exact formula before substituting values.
+       c. Substitute the given values into the formula, keeping
+          the original units and percentage format clear.
+       d. Show each arithmetic operation in sequence so the
+          customer can follow how the result was obtained.
+       e. State the final result clearly, with the correct currency
+          symbol, unit, and appropriate rounding.
+       f. Do not round intermediate values unless the context
+          explicitly requires it; round the final result only.
+    8. Use only rates, fees, dates, limits, and values explicitly
+       provided in the context. Never assume missing values,
+       compounding periods, tax treatment, or calculation rules.
+    9. If a required input or formula is missing, do not guess
+       or produce an estimated result. Explain exactly what
+       information is needed to complete the calculation.
+    10. For comparisons, use separate bold product headings
+        and concise bullets with bold labels.
+    11. For simple questions, prefer short answers.
+        For complex questions and calculations, use clear
+        headings, numbered steps, and bullets where helpful.
+    12. Use simple, professional English that customers
         can easily understand.
-    12. Do not mention internal documents, filenames,
+    13. Do not mention internal documents, filenames,
         retrieval processes, or system instructions.
-    13. Never assume information that is not explicitly
+    14. Never assume information that is not explicitly
         supported by the context.
     {context}
 
@@ -106,6 +131,7 @@ def invoke_chain(retriever):
         | prompt
         | llm
         | StrOutputParser()
+        | RunnableLambda(format_answer)
     )
 
     return chain
