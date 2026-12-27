@@ -13,3 +13,4 @@
 *.doc
 *.docx
 cleaned_docs.json
+.vscode/

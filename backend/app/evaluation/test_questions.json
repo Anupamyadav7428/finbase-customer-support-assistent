@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "dataset_id": "finbase-six-pdf-support",
+  "dataset_version": "1.0.0",
+  "questions": [
+    {
+      "id": "fd-early-close-seven-days",
+      "question": "I opened a fixed deposit five days ago and need to close it now. Will it earn any interest?",
+      "answerable": true,
+      "expected_answer": "No. A fixed deposit closed within seven days of booking earns zero interest.",
+      "required_facts": [
+        "Premature closure within seven days from booking pays zero interest."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_1.pdf",
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "fd-tds-threshold-and-pan",
+      "question": "When is TDS taken from deposit interest, and what rate applies if I have not linked PAN?",
+      "answerable": true,
+      "expected_answer": "TDS is 10% when annual interest across deposits exceeds ₹40,000 (₹50,000 for senior citizens). Without a valid linked PAN, the statutory deduction is 20%.",
+      "required_facts": [
+        "The standard annual interest threshold is above ₹40,000.",
+        "The threshold for senior citizens is above ₹50,000.",
+        "Without a valid linked PAN, TDS is 20%."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_1.pdf",
+          "section": "Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "fd-mutual-fund-sip-and-redemption",
+      "question": "What is the smallest monthly SIP I can start with, and how long can mutual-fund redemption take?",
+      "answerable": true,
+      "expected_answer": "The minimum SIP is ₹100 per month. Redemption proceeds are credited to the FinBase Savings Account in T+1 to T+3 business days, depending on scheme category.",
+      "required_facts": [
+        "The minimum SIP is ₹100 per month.",
+        "Redemption is credited to the FinBase Savings Account.",
+        "Redemption takes T+1 to T+3 business days depending on scheme category."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_1.pdf",
+          "section": "Section 4: FinBase Wealth",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "fd-cashback-unavailable",
+      "question": "What cashback percentage does FinBase pay on a fixed deposit?",
+      "answerable": false,
+      "expected_answer": "The supplied documents do not specify cashback on fixed deposits; do not infer a percentage.",
+      "required_facts": [],
+      "relevant_passages": []
+    },
+    {
+      "id": "payments-failed-debit-reversal",
+      "question": "My UPI payment failed after my account was debited. When should the money return, and is delay compensated?",
+      "answerable": true,
+      "expected_answer": "The failed debit should be automatically reversed within T+2 business days. If it takes longer, FinBase pays ₹100 per calendar day of delay directly to the account, without a manual claim.",
+      "required_facts": [
+        "Failed debits are automatically reversed within T+2 business days.",
+        "Delay beyond T+2 earns ₹100 per calendar day.",
+        "Compensation is credited directly without a manual claim."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_2.pdf",
+          "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "payments-pin-reset-cooling-limit",
+      "question": "After resetting my UPI PIN, how much can I send during the first day?",
+      "answerable": true,
+      "expected_answer": "A security cooling period caps outward UPI payments at ₹5,000 for the first 24 hours after a PIN reset.",
+      "required_facts": [
+        "The first 24 hours after a PIN reset have a ₹5,000 outward UPI limit."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_2.pdf",
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "payments-merchant-dispute-and-credit",
+      "question": "A merchant charged me twice. How soon must I report it, and when can provisional credit arrive?",
+      "answerable": true,
+      "expected_answer": "Report the incorrect or duplicate debit in the app under Transaction Details → Report Issue within three calendar days. Eligible merchant disputes receive provisional credit within seven working days while arbitration proceeds.",
+      "required_facts": [
+        "Incorrect or duplicate merchant debits can be reported in Transaction Details → Report Issue.",
+        "The dispute must be filed within three calendar days.",
+        "Eligible disputes receive provisional credit within seven working days."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_2.pdf",
+          "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "payments-completed-upi-cancellation",
+      "question": "Can FinBase reverse a completed UPI payment if I sent it to the wrong person?",
+      "answerable": true,
+      "expected_answer": "A completed UPI payment is instant and irrevocable. For a wrong recipient, contact them or file a wrong-credit dispute.",
+      "required_facts": [
+        "Completed UPI transactions are irrevocable.",
+        "For a wrong recipient, contact the recipient or file a wrong-credit dispute."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_2.pdf",
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "cards-luxe-metal-forex-comparison",
+      "question": "Compare the foreign-currency markup on the Luxe and Metal cards.",
+      "answerable": true,
+      "expected_answer": "The Luxe markup is 1.50%; the Metal markup is 1.00%.",
+      "required_facts": [
+        "Luxe foreign-currency markup is 1.50%.",
+        "Metal foreign-currency markup is 1.00%."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_3.pdf",
+          "section": "1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+          "page": 2
+        },
+        {
+          "source": "sample_3.pdf",
+          "section": "1.3 FinBase Metal Credit Card (Ultra-Premium)",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "cards-luxe-annual-fee-waiver",
+      "question": "What does the Luxe card cost each year, and what spend waives later annual fees?",
+      "answerable": true,
+      "expected_answer": "The joining and annual fee is ₹999 plus 18% GST. Subsequent annual fees are fully waived when spend exceeds ₹1,20,000 in the preceding membership year.",
+      "required_facts": [
+        "The Luxe joining and annual fee is ₹999 plus 18% GST.",
+        "Subsequent annual fees are waived when annual spend exceeds ₹1,20,000 in the preceding membership year."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_3.pdf",
+          "section": "1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "cards-minimum-amount-due",
+      "question": "How is the minimum amount due on a FinBase credit card calculated?",
+      "answerable": true,
+      "expected_answer": "It is 5% of the total outstanding balance or ₹250, whichever is greater, plus taxes, EMI instalments, and past overdue amounts.",
+      "required_facts": [
+        "The base amount is the greater of 5% of total outstanding or ₹250.",
+        "Taxes, EMI instalments, and past overdue amounts are added."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_3.pdf",
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "cards-luxe-lounge-limits",
+      "question": "How many domestic lounge visits come with Luxe, and can I use them all in one quarter?",
+      "answerable": true,
+      "expected_answer": "Luxe includes four complimentary domestic lounge visits per calendar year, capped at one visit per calendar quarter.",
+      "required_facts": [
+        "Luxe includes four complimentary domestic lounge visits per calendar year.",
+        "Lounge access is capped at one visit per calendar quarter."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_3.pdf",
+          "section": "1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "savings-interest-five-lakh",
+      "question": "If my savings balance is ₹5 lakh, which interest slabs apply to it?",
+      "answerable": true,
+      "expected_answer": "The first ₹1 lakh earns 3.50% p.a.; the incremental ₹4 lakh earns 6.00% p.a. Interest is based on the daily closing balance, compounded quarterly.",
+      "required_facts": [
+        "Balances up to ₹1 lakh earn 3.50% p.a.",
+        "The incremental balance above ₹1 lakh through ₹10 lakh earns 6.00% p.a.",
+        "Interest is calculated on daily closing balance and compounded quarterly."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_4.pdf",
+          "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "savings-upi-imps-limits",
+      "question": "Are UPI and IMPS free, and what daily transfer limits apply to each?",
+      "answerable": true,
+      "expected_answer": "Both are free. UPI is limited to ₹1,00,000 and 20 outbound transactions per rolling 24-hour window; IMPS is limited to ₹5,00,000 per calendar day.",
+      "required_facts": [
+        "UPI transfers are free, capped at ₹1,00,000 and 20 outbound transactions per rolling 24-hour window.",
+        "IMPS is free up to ₹5,00,000 per calendar day."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_4.pdf",
+          "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "savings-atm-allowance",
+      "question": "How many free ATM cash withdrawals do I get at FinBase partner ATMs versus other metro ATMs, and what is charged after that?",
+      "answerable": true,
+      "expected_answer": "There are five free monthly withdrawals at partner ATMs and three at non-partner ATMs in metro cities. Further withdrawals cost ₹21 plus 18% GST each.",
+      "required_facts": [
+        "Five free monthly withdrawals are available at FinBase partner ATMs.",
+        "Three free monthly withdrawals are available at non-partner ATMs in metro cities.",
+        "Subsequent withdrawals cost ₹21 plus 18% GST per transaction."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_4.pdf",
+          "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "savings-interest-credit-dates",
+      "question": "On which dates is savings interest credited to the account?",
+      "answerable": true,
+      "expected_answer": "Interest is credited quarterly on March 31, June 30, September 30, and December 31.",
+      "required_facts": [
+        "Savings interest is credited on March 31, June 30, September 30, and December 31."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_4.pdf",
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "loans-salaried-self-employed-eligibility",
+      "question": "What minimum monthly income and work-history evidence do salaried and self-employed applicants need?",
+      "answerable": true,
+      "expected_answer": "Salaried applicants need ₹25,000 net monthly salary paid by bank transfer, six months with their current employer, and 12 months of verifiable experience. Self-employed applicants need ₹35,000 net monthly business income, two consecutive years of ITRs and audited statements, and 24 months in the same business.",
+      "required_facts": [
+        "Salaried net monthly salary minimum is ₹25,000 and must be paid by bank transfer.",
+        "Salaried applicants need six months with their current employer and 12 months of total verifiable experience.",
+        "Self-employed minimum net monthly business income is ₹35,000.",
+        "Self-employed evidence includes two consecutive years of ITRs and audited balance sheets.",
+        "Self-employed applicants need 24 months in the same line of business."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_5.pdf",
+          "section": "2.2 Employment and Monthly Income Thresholds",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "loans-foreclosure-time-comparison",
+      "question": "How does the foreclosure charge differ if I close the loan after 18 months versus after 26 months?",
+      "answerable": true,
+      "expected_answer": "Before completing 24 months (including at 18 months), the charge is 3% of outstanding principal. After completing 24 months (including at 26 months), it is 1.5% of outstanding principal.",
+      "required_facts": [
+        "Before 24 months the charge is 3% of outstanding principal.",
+        "After 24 months the charge is 1.5% of outstanding principal."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_5.pdf",
+          "section": "Section 6.2: Foreclosure Charges & Rules",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "loans-emi-bounce-penalty",
+      "question": "What happens if my EMI mandate bounces because I do not have enough funds?",
+      "answerable": true,
+      "expected_answer": "A bounce costs ₹500 plus 18% GST. The overdue EMI also accrues penal interest at 2% per month (24% per annum) until it is paid.",
+      "required_facts": [
+        "The mandate bounce charge is ₹500 plus 18% GST per occurrence.",
+        "Penal interest is 2% per month (24% per annum) on the overdue amount until realization."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_5.pdf",
+          "section": "5.2 Bounce and Overdue Penalties",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "loans-tiered-apr",
+      "question": "What APR range applies to a borrower with a bureau score between 750 and 779?",
+      "answerable": true,
+      "expected_answer": "The base APR range for a CIBIL score of 750–779 is 12.00% to 13.99% per annum. The interest rate is fixed for the contracted tenure and calculated on a monthly reducing balance.",
+      "required_facts": [
+        "The CIBIL 750–779 APR range is 12.00% to 13.99% per annum.",
+        "The rate is fixed during the contracted tenure and uses a monthly reducing balance method."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_5.pdf",
+          "section": "4.1 Annual Percentage Rate (APR)",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "kyc-accepted-documents-and-pan",
+      "question": "Which identity documents are accepted for KYC, and when does the policy specifically require PAN?",
+      "answerable": true,
+      "expected_answer": "The five accepted OVDs are Aadhaar, PAN, Indian Passport, Driving License, and Voter ID. PAN is mandatory for credit cards, personal loans, and deposits exceeding ₹50,000.",
+      "required_facts": [
+        "The accepted OVDs are Aadhaar, PAN, Indian Passport, Driving License, and Voter ID.",
+        "PAN is mandatory for credit cards, personal loans, and deposits exceeding ₹50,000."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_6.pdf",
+          "section": "Section 2: Officially Valid Documents (OVD) Accepted",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "kyc-video-preparation",
+      "question": "What should I have ready for Video KYC, and when are agents available?",
+      "answerable": true,
+      "expected_answer": "Have the original physical PAN card, a blank white sheet and black or blue pen, a camera/microphone with high-speed internet, and GPS enabled to verify presence in India. Agents are available Monday through Saturday, 9:00 AM–8:00 PM IST, except national holidays.",
+      "required_facts": [
+        "The customer must show an original physical PAN card; photocopies or screenshots are rejected.",
+        "A blank white sheet and black or blue pen are required for live signature capture.",
+        "GPS must be enabled to verify the customer is physically in India.",
+        "Video KYC hours are Monday through Saturday, 9:00 AM to 8:00 PM IST, excluding national holidays."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_6.pdf",
+          "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "kyc-inactive-dormant-reactivation",
+      "question": "When does an account become inactive or dormant, and how can I reactivate it?",
+      "answerable": true,
+      "expected_answer": "An account is inactive after 12 continuous months without customer transactions and dormant after 24 months. Reactivation requires an in-app digital re-KYC self-declaration and one-minute video verification.",
+      "required_facts": [
+        "An account becomes inactive after 12 continuous months with no customer transactions.",
+        "An account becomes dormant after 24 continuous months.",
+        "Reactivation uses an in-app digital re-KYC self-declaration and one-minute video verification."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_6.pdf",
+          "section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+          "page": 12
+        },
+        {
+          "source": "sample_6.pdf",
+          "section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "kyc-two-factor-threshold",
+      "question": "For which transactions does the security policy require two-factor authentication?",
+      "answerable": true,
+      "expected_answer": "Two-factor authentication is enforced for transactions above ₹2,000.",
+      "required_facts": [
+        "Two-factor authentication is enforced for transactions above ₹2,000."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_6.pdf",
+          "section": "Section 7: Information Security Architecture & Telemetry Standards 7",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "kyc-video-review-time-unavailable",
+      "question": "How many hours after my Video KYC session will FinBase approve or reject my application?",
+      "answerable": false,
+      "expected_answer": "The supplied KYC policy gives Video KYC operating hours but does not specify an approval or decision turnaround time.",
+      "required_facts": [],
+      "relevant_passages": []
+    },
+    {
+      "id": "cross-source-upi-daily-limit",
+      "question": "Do the payment SOP and savings-account manual agree on the normal UPI daily cap?",
+      "answerable": true,
+      "expected_answer": "Yes. Both state a ₹1,00,000 daily cumulative limit and a maximum of 20 outbound transactions per rolling 24-hour window.",
+      "required_facts": [
+        "The payments SOP states a ₹1,00,000 cap and 20 outbound transactions per rolling 24-hour window.",
+        "The savings-account manual states the same ₹1,00,000 cap and 20 outbound transactions per rolling 24-hour window."
+      ],
+      "relevant_passages": [
+        {
+          "source": "sample_2.pdf",
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+          "page": 11
+        },
+        {
+          "source": "sample_4.pdf",
+          "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+          "page": 2
+        }
+      ]
+    }
+  ]
+}

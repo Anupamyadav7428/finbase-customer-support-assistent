@@ -1,0 +1,2052 @@
+{
+  "report_schema_version": 1,
+  "generated_at": "2026-12-27T13:22:11.625307+00:00",
+  "dataset": {
+    "id": "finbase-six-pdf-support",
+    "version": "1.0.0",
+    "schema_version": 1,
+    "sha256": "1a7fbc6e1a2c74ae3d2589e2de5698c1be23bedfb7f7b4c61185d1ef2e12db0c",
+    "question_count": 26
+  },
+  "configuration": {
+    "k": 12,
+    "mode": "retrieval",
+    "retrieval_metric_granularity": "unique_source_page",
+    "retriever": {
+      "search_type": "mmr",
+      "fetch_k": 60,
+      "lambda_mult": 0.5
+    },
+    "answer_generation": null
+  },
+  "retrieval": {
+    "questions": [
+      {
+        "id": "fd-early-close-seven-days",
+        "question": "I opened a fixed deposit five days ago and need to close it now. Will it earn any interest?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 2: Premature Liquidation and Penalties",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 2: Premature Liquidation and Penalties",
+            "page": 2
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 8
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 25
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 17
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.2,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "fd-tds-threshold-and-pan",
+        "question": "When is TDS taken from deposit interest, and what rate applies if I have not linked PAN?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H",
+            "page": 2
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 12
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+            "page": 1
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "fd-mutual-fund-sip-and-redemption",
+        "question": "What is the smallest monthly SIP I can start with, and how long can mutual-fund redemption take?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 4: FinBase Wealth",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 4: FinBase Wealth — Mutual Funds & SIP",
+            "page": 2
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 1
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+            "page": 1
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 9: Wealth Portfolio Risk & Asset Management Standards 9",
+            "page": 3
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 9: Wealth Portfolio Risk & Asset Management Standards 9",
+            "page": 4
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 11: Payment Gateway Mechanics & Settlement Standards 11",
+            "page": 4
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 11: Payment Gateway Mechanics & Settlement Standards 11",
+            "page": 5
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 1: Customer Identification and KYC Tiers",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 15: Savings Account Telemetry & Operational Standards 15",
+            "page": 6
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 18
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "fd-cashback-unavailable",
+        "question": "What cashback percentage does FinBase pay on a fixed deposit?",
+        "answerable": false,
+        "relevant_passages": [],
+        "retrieved_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 26
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 1
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+            "page": 2
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 1
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 9
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+            "page": 2
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": null,
+          "recall_at_k": null,
+          "mrr": null,
+          "hit_rate_at_k": null
+        }
+      },
+      {
+        "id": "payments-failed-debit-reversal",
+        "question": "My UPI payment failed after my account was debited. When should the money return, and is delay compensated?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 14
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 12
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+            "page": 1
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+            "page": 2
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 6: Payment Gateway Mechanics & Settlement Standards 6",
+            "page": 3
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.09090909090909091,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "payments-pin-reset-cooling-limit",
+        "question": "After resetting my UPI PIN, how much can I send during the first day?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 11
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 9
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 14
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 6: Credit Card Processing Rules & Security Standards 6",
+            "page": 3
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "mrr": 0.0,
+          "hit_rate_at_k": 0.0
+        }
+      },
+      {
+        "id": "payments-merchant-dispute-and-credit",
+        "question": "A merchant charged me twice. How soon must I report it, and when can provisional credit arrive?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 25
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+            "page": 3
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+            "page": 1
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 21: Master Auto-Reversal SLA and Compensation Matrix",
+            "page": 8
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 5: Electronic Fraud & Zero Liability Policy",
+            "page": 2
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.2,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "payments-completed-upi-cancellation",
+        "question": "Can FinBase reverse a completed UPI payment if I sent it to the wrong person?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 10
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 25
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+            "page": 1
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+            "page": 2
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 14
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 17
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "mrr": 0.0,
+          "hit_rate_at_k": 0.0
+        }
+      },
+      {
+        "id": "cards-luxe-metal-forex-comparison",
+        "question": "Compare the foreign-currency markup on the Luxe and Metal cards.",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "1.3 FinBase Metal Credit Card (Ultra-Premium)",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 9
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 1
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 19: Credit Card Processing Rules & Security Standards 19",
+            "page": 8
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.09090909090909091,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "cards-luxe-annual-fee-waiver",
+        "question": "What does the Luxe card cost each year, and what spend waives later annual fees?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 1
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+            "page": 9
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 12
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.2,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "cards-minimum-amount-due",
+        "question": "How is the minimum amount due on a FinBase credit card calculated?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 23
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 26
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 1: Account Features and Minimum Balance Terms",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 22
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.5,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "cards-luxe-lounge-limits",
+        "question": "How many domestic lounge visits come with Luxe, and can I use them all in one quarter?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 1
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 11
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 11
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.125,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "savings-interest-five-lakh",
+        "question": "If my savings balance is ₹5 lakh, which interest slabs apply to it?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+            "page": 2
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 1
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 2
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 4: Interest Rate Mechanics & Processing Fees",
+            "page": 2
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 5: Savings Account Telemetry & Operational Standards 5",
+            "page": 3
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 5: Repayment, EMI Mandate, and Default Penalties",
+            "page": 3
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 5: Credit Card Processing Rules & Security Standards 5",
+            "page": 3
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.5,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "savings-upi-imps-limits",
+        "question": "Are UPI and IMPS free, and what daily transfer limits apply to each?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+            "page": 1
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 21: Master Schedule of Savings Account Charges",
+            "page": 8
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 21: Master Schedule of Savings Account Charges",
+            "page": 9
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 11: Savings Account Telemetry & Operational Standards 11",
+            "page": 5
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "savings-atm-allowance",
+        "question": "How many free ATM cash withdrawals do I get at FinBase partner ATMs versus other metro ATMs, and what is charged after that?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 1
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 1: Introduction and Card Tiers Overview",
+            "page": 2
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 4: FinBase Wealth — Mutual Funds & SIP",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 6: Emergency Account & Card Blocking Protocols",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+            "page": 9
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 20
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.3333333333333333,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "savings-interest-credit-dates",
+        "question": "On which dates is savings interest credited to the account?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 10
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+            "page": 2
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 9
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 1
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+            "page": 2
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 6: Savings Account Telemetry & Operational Standards 6",
+            "page": 3
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 10
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.08333333333333333,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "loans-salaried-self-employed-eligibility",
+        "question": "What minimum monthly income and work-history evidence do salaried and self-employed applicants need?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "2.2 Employment and Monthly Income Thresholds",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 2: Borrower Eligibility Criteria",
+            "page": 1
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 2: Borrower Eligibility Criteria",
+            "page": 2
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 9
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 15: Operational Procedures, Underwriting Rules & Standards 15",
+            "page": 6
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 15: Operational Procedures, Underwriting Rules & Standards 15",
+            "page": 7
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 12
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 9: Operational Procedures, Underwriting Rules & Standards 9",
+            "page": 4
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.5,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "loans-foreclosure-time-comparison",
+        "question": "How does the foreclosure charge differ if I close the loan after 18 months versus after 26 months?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 6.2: Foreclosure Charges & Rules",
+            "page": 3
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+            "page": 3
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 21: Master Schedule of Personal Loan Fees and Charges",
+            "page": 9
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 2: Borrower Eligibility Criteria",
+            "page": 1
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 2: Borrower Eligibility Criteria",
+            "page": 2
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+            "page": 2
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.25,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "loans-emi-bounce-penalty",
+        "question": "What happens if my EMI mandate bounces because I do not have enough funds?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "5.2 Bounce and Overdue Penalties",
+            "page": 3
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 5: Repayment, EMI Mandate, and Default Penalties",
+            "page": 2
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 5: Repayment, EMI Mandate, and Default Penalties",
+            "page": 3
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 19: Payment Gateway Mechanics & Settlement Standards 19",
+            "page": 8
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 2: Borrower Eligibility Criteria",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 14: Savings Account Telemetry & Operational Standards 14",
+            "page": 6
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 18
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.14285714285714285,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "loans-tiered-apr",
+        "question": "What APR range applies to a borrower with a bureau score between 750 and 779?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "4.1 Annual Percentage Rate (APR)",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+            "page": 2
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": null,
+            "page": 1
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 4: Interest Rate Mechanics & Processing Fees",
+            "page": 2
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 7: Operational Procedures, Underwriting Rules & Standards 7",
+            "page": 3
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 24
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100)",
+            "page": 25
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.25,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "kyc-accepted-documents-and-pan",
+        "question": "Which identity documents are accepted for KYC, and when does the policy specifically require PAN?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 2: Officially Valid Documents (OVD) Accepted",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": null,
+            "page": 1
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 14
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 2: Officially Valid Documents (OVD) Accepted",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 8
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section KYC-EXT-001: Extended Operational Protocol 1",
+            "page": 25
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 16
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 0.2,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "kyc-video-preparation",
+        "question": "What should I have ready for Video KYC, and when are agents available?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 10
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": null,
+            "page": 1
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 14
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 9
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 6: Wealth Portfolio Risk & Asset Management Standards 6",
+            "page": 2
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 1.0,
+          "mrr": 1.0,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "kyc-inactive-dormant-reactivation",
+        "question": "When does an account become inactive or dormant, and how can I reactivate it?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+            "page": 12
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+            "page": 13
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 20
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 12
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 17: Credit Card Processing Rules & Security Standards 17",
+            "page": 8
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 1: Account Features and Minimum Balance Terms",
+            "page": 1
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.08333333333333333,
+          "recall_at_k": 0.5,
+          "mrr": 0.2,
+          "hit_rate_at_k": 1.0
+        }
+      },
+      {
+        "id": "kyc-two-factor-threshold",
+        "question": "For which transactions does the security policy require two-factor authentication?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 7: Information Security Architecture & Telemetry Standards 7",
+            "page": 3
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 21
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 11
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 16
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 4: Payment Gateway Mechanics & Settlement Standards 4",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 16: Information Security Architecture & Telemetry Standards 16",
+            "page": 6
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section KYC-EXT-002: Extended Operational Protocol 2",
+            "page": 25
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 6: Credit Card Processing Rules & Security Standards 6",
+            "page": 3
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 6: Credit Card Processing Rules & Security Standards 6",
+            "page": 4
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 16: Savings Account Telemetry & Operational Standards 16",
+            "page": 6
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "mrr": 0.0,
+          "hit_rate_at_k": 0.0
+        }
+      },
+      {
+        "id": "kyc-video-review-time-unavailable",
+        "question": "How many hours after my Video KYC session will FinBase approve or reject my application?",
+        "answerable": false,
+        "relevant_passages": [],
+        "retrieved_passages": [
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 8
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section KYC-EXT-001: Extended Operational Protocol 1",
+            "page": 25
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 13
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 22
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 23
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+            "page": 2
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": null,
+            "page": 1
+          },
+          {
+            "source": "sample_6.pdf",
+            "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100)",
+            "page": 17
+          },
+          {
+            "source": "sample_5.pdf",
+            "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+            "page": 3
+          },
+          {
+            "source": "sample_1.pdf",
+            "section": "Section 2: Premature Liquidation and Penalties",
+            "page": 2
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+            "page": 2
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": null,
+          "recall_at_k": null,
+          "mrr": null,
+          "hit_rate_at_k": null
+        }
+      },
+      {
+        "id": "cross-source-upi-daily-limit",
+        "question": "Do the payment SOP and savings-account manual agree on the normal UPI daily cap?",
+        "answerable": true,
+        "relevant_passages": [
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 11
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+            "page": 2
+          }
+        ],
+        "retrieved_passages": [
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 11
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+            "page": 1
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 19
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100)",
+            "page": 15
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+            "page": 2
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 21: Master Schedule of Savings Account Charges",
+            "page": 8
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 21: Master Schedule of Savings Account Charges",
+            "page": 9
+          },
+          {
+            "source": "sample_3.pdf",
+            "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+            "page": 18
+          },
+          {
+            "source": "sample_4.pdf",
+            "section": "Section 6: Savings Account Telemetry & Operational Standards 6",
+            "page": 3
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 21: Master Auto-Reversal SLA and Compensation Matrix",
+            "page": 8
+          },
+          {
+            "source": "sample_2.pdf",
+            "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100)",
+            "page": 10
+          }
+        ],
+        "retrieved_result_count": 12,
+        "no_result": false,
+        "metrics": {
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "mrr": 0.0,
+          "hit_rate_at_k": 0.0
+        }
+      }
+    ],
+    "aggregate": {
+      "answerable_question_count": 24,
+      "unanswerable_question_count": 2,
+      "answerable": {
+        "precision_at_k": 0.06944444444444443,
+        "recall_at_k": 0.8125,
+        "mrr": 0.3277642496392496,
+        "hit_rate_at_k": 0.8333333333333334
+      },
+      "unanswerable_no_result_rate": 0.0,
+      "unanswerable_empty_result_count": 0
+    }
+  },
+  "gate": {
+    "min_mrr": null,
+    "passed": true
+  }
+}
