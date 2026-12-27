@@ -21,6 +21,28 @@ information from PDFs stored in ChromaDB and generates a response with Gemini.
 
 ## Setup
 
+### Run the backend with Docker
+
+Build the backend image from the repository root:
+
+```powershell
+docker build -t finbase-support-api .
+```
+
+Run the API with your Gemini key and a persistent ChromaDB volume:
+
+```powershell
+docker run --rm -p 8000:8000 -e LLM_API_KEY=your-gemini-api-key -v finbase-chroma:/workspace/chroma_db finbase-support-api
+```
+
+The API is available at `http://localhost:8000`. The named volume preserves the
+vector index across container restarts. The backend does not index documents
+automatically. Populate the volume once before asking questions:
+
+```powershell
+docker run --rm -v finbase-chroma:/workspace/chroma_db finbase-support-api python -c "from app.services.chunking import cleaned_docs, create_chunks; from app.services.embeddings import create_embedding; create_embedding(create_chunks(cleaned_docs))"
+```
+
 ### 1. Configure the backend
 
 From the repository root, create the Python environment and install backend
