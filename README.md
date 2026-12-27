@@ -36,12 +36,20 @@ docker run --rm -p 8000:8000 -e LLM_API_KEY=your-gemini-api-key -v finbase-chrom
 ```
 
 The API is available at `http://localhost:8000`. The named volume preserves the
-vector index across container restarts. The backend does not index documents
-automatically. Populate the volume once before asking questions:
+vector index across container restarts. PDFs and evaluation assets are excluded
+from the production image. The backend does not index documents automatically.
+Mount the local PDFs and populate the volume once before asking questions:
 
 ```powershell
-docker run --rm -v finbase-chroma:/workspace/chroma_db finbase-support-api python -c "from app.services.chunking import cleaned_docs, create_chunks; from app.services.embeddings import create_embedding; create_embedding(create_chunks(cleaned_docs))"
+docker run --rm -v finbase-chroma:/workspace/chroma_db --mount "type=bind,source=$((Get-Location).Path)\backend\data,target=/workspace/backend/data" finbase-support-api python -c "from app.services.chunking import cleaned_docs, create_chunks; from app.services.embeddings import create_embedding; create_embedding(create_chunks(cleaned_docs))"
 ```
+
+The container listens on port `8000` by default and uses the `PORT` environment
+variable when set by a hosting provider.
+The quantized ONNX version of the Hugging Face embedding model is loaded on the
+first embedding request rather than during application startup. This avoids
+bundling PyTorch in the image; the first chat request can take longer while the
+model downloads and loads.
 
 ### 1. Configure the backend
 

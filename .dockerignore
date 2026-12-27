@@ -8,6 +8,10 @@
 **/venv
 **/__pycache__
 **/.pytest_cache
+backend/app/evaluation
+backend/tests
+backend/data
+backend/vector_store
 chroma_db
 frontend/node_modules
 frontend/dist
