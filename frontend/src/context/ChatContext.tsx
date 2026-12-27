@@ -1,11 +1,10 @@
 import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ChatContext, type ChatMessage } from './chat-context'
+import { getChatApiUrl } from '../api-url'
 
 interface ChatResponse {
   reply: string
 }
-
-const apiBaseUrl = import.meta.env.VITE_API_BASE_URL?.replace(/\/+$/, '') || '/api'
 
 function isChatResponse(payload: unknown): payload is ChatResponse {
   return (
@@ -36,7 +35,7 @@ export function ChatProvider({ children }: { children: ReactNode }) {
     ])
 
     try {
-      const response = await fetch(`${apiBaseUrl}/chat/ask`, {
+      const response = await fetch(getChatApiUrl(import.meta.env.VITE_API_BASE_URL), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: content }),

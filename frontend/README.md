@@ -19,4 +19,4 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite. To use a different API base, set `VITE_API_BASE_URL` before building or running Vite. For cross-origin deployments, configure the API server to allow the frontend origin; for same-origin deployments, route `/api` to FastAPI with a reverse proxy.
+Open the local URL printed by Vite. To use a different API base, set `VITE_API_BASE_URL` before building or running Vite. Absolute API URLs may include a trailing `/api`; the client removes that suffix before adding `/chat/ask`. For cross-origin deployments, configure the API server to allow the frontend origin; for same-origin deployments, route `/api` to FastAPI with a reverse proxy.
