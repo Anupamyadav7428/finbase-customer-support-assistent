@@ -1,4 +1,5 @@
 from langchain_core.output_parsers import StrOutputParser
+import re
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.runnables import (
     RunnableLambda,
@@ -15,6 +16,16 @@ from ..config import (
 
 def format_docs(docs):
     return "\n\n".join(doc.page_content for doc in docs)
+
+
+def format_answer(answer: str) -> str:
+    """Place each bullet point in its own paragraph."""
+    answer = answer.strip()
+    return re.sub(
+        r"\s*•\s*",
+        lambda match: ("\n\n" if match.start() else "") + "• ",
+        answer,
+    )
 
 
 def invoke_chain(retriever):
@@ -106,6 +117,7 @@ def invoke_chain(retriever):
         | prompt
         | llm
         | StrOutputParser()
+        | RunnableLambda(format_answer)
     )
 
     return chain
